@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>지쿱(GCOOP) 온 가족 안심 오랄 케어</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+        body { font-family: 'Noto Sans KR', sans-serif; overflow-x: hidden; }
+        .bg-gcoop-green { background-color: #00813d; }
+        .text-gcoop-green { color: #00813d; }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .image-container { position: relative; overflow: hidden; background: #f3f4f6; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+        .image-container img { width: 100%; height: 100%; object-fit: cover; }
+        .fallback-text { display: none; position: absolute; inset: 0; align-items: center; justify-content: center; background: #f3f4f6; color: #9ca3af; font-weight: bold; text-align: center; padding: 1rem; border: 2px dashed #d1d5db; }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Section 1: Hero (Intro) -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden bg-gray-50">
+        <div class="absolute inset-0 z-0">
+            <div class="image-container opacity-70">
+                <img src="Product Placement in Family Scene.jpg" alt="지쿱 가족 배경" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="fallback-text">이미지 로드 중: Product Placement in Family Scene.jpg</div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-b from-white/10 via-transparent to-white"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <span class="inline-block px-4 py-1 border border-gcoop-green text-gcoop-green rounded-full text-sm font-bold mb-6 tracking-widest uppercase">Premium Oral Care</span>
+            <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6">
+                양치 후 마시는 오렌지 주스,<br>
+                <span class="text-gcoop-green">왜 달콤할까요?</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 font-medium leading-relaxed mb-10">
+                혀를 마비시키는 독한 화학 성분은 비우고,<br class="hidden md:block">
+                자연의 순수함을 정직하게 채웠습니다.
+            </p>
+            
+            <!-- 상단 구매하기 버튼 추가 -->
+            <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=265&signature=6229e6889cfdcb81bd192025f8df88df777cb810541ea20f64db1216ccdd00ef" target="_blank" class="inline-block bg-gcoop-green text-white font-bold px-10 py-4 rounded-full shadow-2xl hover:bg-green-700 transition-all transform hover:scale-105 mb-10">
+                지금 바로 구매하기 <i class="fa-solid fa-cart-shopping ml-2"></i>
+            </a>
+
+            <div class="mt-4 animate-bounce">
+                <i class="fa-solid fa-chevron-down text-gcoop-green text-2xl"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Pain Point -->
+    <section class="py-24 bg-white px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="fade-in">
+                <div class="image-container shadow-2xl overflow-hidden rounded-3xl min-h-[400px]">
+                    <img src="Man Brushing Teeth.jpg" alt="불편한 양치질" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="fallback-text">이미지 로드 중: Man Brushing Teeth.jpg</div>
+                </div>
+            </div>
+            <div class="fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold mb-8 leading-snug">
+                    매일 아침,<br>
+                    <span class="text-red-500 underline decoration-red-200">고통스러운 양치질</span>을<br>
+                    하고 있진 않나요?
+                </h2>
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4">
+                        <div class="mt-1 bg-red-50 p-2 rounded-lg text-red-500"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <p class="text-gray-600">입안이 따가울 정도로 자극적인 매운맛</p>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="mt-1 bg-red-50 p-2 rounded-lg text-red-500"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <p class="text-gray-600">양치 후에도 가시지 않는 텁텁함과 쓴맛</p>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="mt-1 bg-red-50 p-2 rounded-lg text-red-500"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <p class="text-gray-600">성분표를 봐도 알 수 없는 화학 보존제 걱정</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Solution (USP 1 - Child Safety) -->
+    <section class="py-24 bg-gray-50 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="max-w-4xl mx-auto text-center mb-16">
+                <h2 class="text-4xl font-bold mb-6">비울수록 살아나는<br><span class="text-gcoop-green">입안 본연의 건강함</span></h2>
+                <p class="text-gray-500">11가지 유해 우려 성분 배제로 아이부터 어른까지 안심하세요.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1 fade-in">
+                    <h3 class="text-2xl font-bold mb-4 italic">"우리 아이가 먼저 찾는 순한 맛"</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        가습기 살균제 성분(CMIT/MIT)과 합성 보존제를 과감히 뺐습니다. USDA 유기농 인증을 받은 자연 유래 성분들이 입안을 건강하게 가꿔줍니다.
+                    </p>
+                    <div class="flex gap-4">
+                        <div class="bg-white p-4 rounded-2xl shadow-sm flex-1 text-center border border-gray-100">
+                            <i class="fa-solid fa-leaf text-gcoop-green text-2xl mb-2"></i>
+                            <p class="text-xs font-bold text-gray-400">ORGANIC</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-2xl shadow-sm flex-1 text-center border border-gray-100">
+                            <i class="fa-solid fa-shield-heart text-gcoop-green text-2xl mb-2"></i>
+                            <p class="text-xs font-bold text-gray-400">SAFE CARE</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 fade-in">
+                    <div class="image-container rounded-3xl overflow-hidden min-h-[400px] shadow-lg">
+                        <img src="Child Brushing Teeth.jpg" alt="어린이 양치" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="fallback-text">이미지 로드 중: Child Brushing Teeth.jpg</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: USP 2 - Freshness -->
+    <section class="py-24 bg-white px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16">
+            <div class="w-full md:w-1/2 fade-in">
+                <div class="image-container rounded-[4rem] relative min-h-[500px] shadow-xl border-8 border-white">
+                    <img src="Woman Brushing Teeth.jpg" alt="여성 상쾌한 양치" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="fallback-text">이미지 로드 중: Woman Brushing Teeth.jpg</div>
+                    <div class="absolute -bottom-6 -right-6 bg-yellow-400 p-8 rounded-full shadow-lg transform rotate-12">
+                        <p class="font-black text-center text-sm leading-tight text-black italic">NO JUICE<br>RESPONSE!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 fade-in text-right md:text-left">
+                <h2 class="text-4xl font-black mb-8 leading-tight text-gcoop-green uppercase tracking-tighter italic">
+                    Sweet & Fresh Morning
+                </h2>
+                <p class="text-xl font-bold mb-6 italic">"양치 후 사과 한 입, 그 달콤함이 그대로!"</p>
+                <p class="text-gray-600 leading-relaxed mb-8">
+                    지쿱 치약은 혀의 미각 세포를 마비시키는 합성 계면활성제(SLS) 대신 식물성 계면활성제를 사용합니다. 사소해 보이지만 일상의 작은 행복까지 디자인한 지쿱만의 배려입니다.
+                </p>
+                <div class="inline-block px-6 py-3 bg-gray-50 rounded-xl border border-gray-100">
+                    <p class="text-sm font-bold text-gcoop-green">#NoJuice현상 #본연의맛보호 #프리미엄기술</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Synergy Product (Toothbrush & Soap) -->
+    <section class="py-24 bg-black text-white px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-bold mb-4">완벽한 욕실 리추얼을 위한 선택</h2>
+                <p class="text-gray-400">전문가가 제안하는 지쿱 토탈 케어 라인업</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Toothbrush -->
+                <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800 fade-in">
+                    <div class="h-80 image-container bg-zinc-800 border-zinc-700 mb-8 rounded-2xl overflow-hidden shadow-inner">
+                         <img src="Toothbrush Product Shot.jpg" alt="칫솔 상세컷" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                         <div class="fallback-text">이미지 로드 중: Toothbrush Product Shot.jpg</div>
+                    </div>
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-2xl font-bold flex items-center gap-3">금&숯 항균 칫솔</h3>
+                        <span class="px-3 py-1 bg-yellow-600 rounded text-xs font-bold uppercase tracking-widest">99.9% 항균</span>
+                    </div>
+                    <p class="text-zinc-400 leading-relaxed">특수 가공된 금과 숯가루 첨가로 세균 번식 걱정 NO! 부드러운 이중 미세모로 잇몸 사이사이까지 정밀하게 케어하세요.</p>
+                </div>
+                
+                <!-- Soap -->
+                <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800 fade-in">
+                    <div class="h-80 image-container bg-zinc-800 border-zinc-700 mb-8 rounded-2xl overflow-hidden shadow-inner">
+                         <img src="유황비누.jpg" alt="유황비누 상세컷" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                         <div class="fallback-text">이미지 로드 중: 유황비누.jpg</div>
+                    </div>
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-2xl font-bold flex items-center gap-3">에코어스노우 유황비누</h3>
+                        <span class="px-3 py-1 bg-orange-600 rounded text-xs font-bold uppercase tracking-widest">2.5억 년의 신비</span>
+                    </div>
+                    <p class="text-zinc-400 leading-relaxed">히말라야 암염에서 온 유황 성분 100ppm 함유. 저온 숙성(CP) 공법으로 영양을 보존하여 세안 후에도 당김 없는 촉촉함을 선사합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Social Proof -->
+    <section class="py-24 bg-white px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12">"온 가족이 함께 써서 더 행복합니다"</h2>
+            <div class="image-container max-w-2xl mx-auto rounded-3xl h-[400px] shadow-2xl overflow-hidden mb-12 border-8 border-gray-50">
+                <img src="Grandmother Brushing Teeth.jpg" alt="할머니 양치" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="fallback-text">이미지 로드 중: Grandmother Brushing Teeth.jpg</div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="p-4 bg-gray-50 rounded-xl">
+                    <p class="text-2xl font-black text-gcoop-green">4.9/5</p>
+                    <p class="text-xs text-gray-400 font-bold uppercase mt-1">Review Score</p>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-xl">
+                    <p class="text-2xl font-black text-gcoop-green">144k+</p>
+                    <p class="text-xs text-gray-400 font-bold uppercase mt-1">Total Sales</p>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-xl">
+                    <p class="text-2xl font-black text-gcoop-green">92%</p>
+                    <p class="text-xs text-gray-400 font-bold uppercase mt-1">Re-purchase</p>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-xl">
+                    <p class="text-2xl font-black text-gcoop-green">USDA</p>
+                    <p class="text-xs text-gray-400 font-bold uppercase mt-1">Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: CTA -->
+    <section class="py-24 bg-gcoop-green text-white text-center px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-black mb-8 leading-tight">
+                망설일수록 우리 가족의 입안은<br>
+                화학 성분에 노출됩니다.
+            </h2>
+            <p class="text-lg opacity-80 mb-12 font-medium">지금, 가장 순수한 안심 케어를 선물하세요.</p>
+            
+            <!-- 하단 구매하기 버튼 링크 연결 -->
+            <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=265&signature=6229e6889cfdcb81bd192025f8df88df777cb810541ea20f64db1216ccdd00ef" target="_blank" class="inline-block bg-white text-gcoop-green font-black px-12 py-5 rounded-full text-xl shadow-2xl hover:bg-yellow-100 transition-all transform hover:scale-105 active:scale-95">
+                지쿱 안심 세트 지금 구매하기 <i class="fa-solid fa-arrow-right ml-2"></i>
+            </a>
+            
+            <p class="mt-8 text-sm opacity-60">전국 무료 배송 이벤트 진행 중 (5만원 이상 구매 시)</p>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-gray-50 text-center text-gray-400 text-sm">
+        <p>© 2024 GCOOP All Rights Reserved. 본 페이지는 실제 제품 촬영 이미지를 사용하여 제작되었습니다.</p>
+    </footer>
+
+    <script>
+        // Simple Scroll Reveal Effect
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
